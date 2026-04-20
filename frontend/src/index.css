@@ -1,0 +1,47 @@
+:root {
+  color-scheme: light;
+  --paper: #f3f0e9;
+  --ink: #0b141a;
+  --ink-soft: #354049;
+  --accent: #f25c2f;
+  --accent-soft: #f2a27a;
+  --mint: #86c5b4;
+  --sun: #f6d56b;
+  --line: #d6d1c8;
+  --surface: #fdfaf4;
+  --shadow: 0 12px 28px rgba(11, 20, 26, 0.12);
+  --radius-lg: 28px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Fraunces", "Georgia", serif;
+  margin: 0;
+  font-weight: 600;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
